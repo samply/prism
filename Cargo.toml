@@ -1,6 +1,6 @@
 [package]
 name = "prism"
-version = "0.2.0"
+version = "0.2.1"
 edition = "2021"
 license = "Apache-2.0"
 
@@ -8,7 +8,7 @@ license = "Apache-2.0"
 
 [dependencies]
 axum = "0.8"
-base64 = "0.22.1"
+base64 = "0.23.0"
 reqwest = { version = "0.13", default-features = false, features = ["json", "default-tls", "stream"] }
 serde = { version = "1.0.152", features = ["serde_derive"] }
 serde_json = "1.0.96"
@@ -17,7 +17,7 @@ chrono = "0.4.31"
 tokio = { version = "1.25.0", default-features = false, features = ["signal", "rt-multi-thread", "macros"] }
 beam-lib = { git = "https://github.com/samply/beam", branch = "develop", features = ["http-util"] }
 tower-http = { version = "0.7", features = ["cors"] }
-sse-stream = "0.2.3"
+sse-stream = "0.3.0"
 anyhow = "1"
 futures-util = "0.3"
 
